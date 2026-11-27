@@ -32,7 +32,7 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           context: .
-          file: Dockerfile.cuda
+          file: Dockerfile
           builder: ${{ steps.buildx.outputs.name }}
           push: true
           build-args: |
