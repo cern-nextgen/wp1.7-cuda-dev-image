@@ -1,4 +1,11 @@
-FROM nvidia/cuda:13.1.2-devel-rockylinux9
+ARG CUDA_VERSION=13.1.2
+
+FROM nvidia/cuda:${CUDA_VERSION}-devel-rockylinux9
+
+ARG CUDA_VERSION
+
+LABEL org.opencontainers.image.title="CUDA SDK (Rocky Linux 9)" \
+      org.opencontainers.image.version="${CUDA_VERSION}"
 
 RUN dnf install -y git diffutils environment-modules which && \
     dnf clean all && \
