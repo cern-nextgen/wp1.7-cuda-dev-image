@@ -7,7 +7,9 @@ ARG CUDA_VERSION
 LABEL org.opencontainers.image.title="CUDA SDK (Rocky Linux 9)" \
       org.opencontainers.image.version="${CUDA_VERSION}"
 
-RUN dnf install -y git diffutils environment-modules which xz && \
+RUN dnf upgrade -y --setopt=install_weak_deps=False && \
+    dnf config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.repo && \
+    dnf install -y gh git diffutils environment-modules which xz && \
     dnf clean all && \
     rm -rf /var/cache/dnf /var/lib/dnf/history* /var/log/*
 
