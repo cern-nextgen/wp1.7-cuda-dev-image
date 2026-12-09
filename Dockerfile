@@ -17,10 +17,10 @@ RUN dnf upgrade -y --setopt=install_weak_deps=False && \
         environment-modules \
         gh \
         git \
-        nsight-systems-cli-2026.6.1 \
         python3-pip \
         which \
         xz && \
+    dnf install --nogpgcheck -y nsight-systems-cli-2026.6.1 && \
     dnf clean all && \
     rm -rf /var/cache/dnf /var/lib/dnf/history* /var/log/*
 
