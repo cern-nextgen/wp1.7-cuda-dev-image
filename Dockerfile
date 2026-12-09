@@ -12,6 +12,7 @@ RUN dnf upgrade -y --setopt=install_weak_deps=False && \
     dnf config-manager --set-enabled crb && \
     dnf config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.repo && \
     dnf install -y \
+        cmake \
         diffutils \
         environment-modules \
         gh \
