@@ -1,4 +1,4 @@
-name: wp1.7-cuda-devel-rockylinux9
+name: wp1.7-cuda-devel-rockylinux10
 
 on:
   workflow_dispatch:
@@ -38,4 +38,4 @@ jobs:
           build-args: |
             CUDA_VERSION=${{ inputs.cuda-version }}
           tags: |
-            ${{ secrets.REGISTRY_URL }}/ngt-wp1.7/wp1.7-cuda-devel-rockylinux9:${{ inputs.cuda-version }}
+            ${{ secrets.REGISTRY_URL }}/ngt-wp1.7/wp1.7-cuda-devel-rockylinux10:${{ inputs.cuda-version }}
