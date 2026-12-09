@@ -17,7 +17,7 @@ RUN dnf upgrade -y --setopt=install_weak_deps=False && \
         environment-modules \
         gh \
         git \
-        nsight-systems-cli \
+        nsight-systems-cli-2026.6.1 \
         python3-pip \
         which \
         xz && \
