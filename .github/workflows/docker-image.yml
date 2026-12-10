@@ -9,7 +9,7 @@ on:
         required: true
         default: "13.1.0"
       nsys-version:
-        description: "CUDA version"
+        description: "Nsight Systems CLI version"
         type: string
         required: true
         default: "2026.6.1"
