@@ -8,6 +8,11 @@ on:
         type: string
         required: true
         default: "13.1.0"
+      nsys-version:
+        description: "CUDA version"
+        type: string
+        required: true
+        default: "2026.6.1"
 
 jobs:
   build:
@@ -37,5 +42,6 @@ jobs:
           push: true
           build-args: |
             CUDA_VERSION=${{ inputs.cuda-version }}
+            NSYS_VERSION=${{ inputs.nsys-version }}
           tags: |
             ${{ secrets.REGISTRY_URL }}/ngt-wp1.7/wp1.7-cuda-devel-rockylinux10:${{ inputs.cuda-version }}
